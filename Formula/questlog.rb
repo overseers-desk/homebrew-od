@@ -6,8 +6,8 @@
 class Questlog < Formula
   desc "GUI for finding, reading, and reopening past Claude Code sessions"
   homepage "https://github.com/overseers-desk/questlog"
-  url "https://github.com/overseers-desk/questlog/archive/refs/tags/v1.3.3.tar.gz"
-  sha256 "b3232f4754896bfb224b92f777f8bd9000464a0aa7fd776d8c192d1541fa7efd"
+  url "https://github.com/overseers-desk/questlog/archive/refs/tags/v1.3.4.tar.gz"
+  sha256 "bc75305c4ab4f730284762446b058a1237a41ed409afbde8a5f0f46c42411ec8"
   license "MIT"
 
   depends_on "tcl-tk"
