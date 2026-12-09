@@ -5,8 +5,8 @@
 #   brew install --cask robco-term
 
 cask "robco-term" do
-  version "0.3.4"
-  sha256 "50c759f34197a90164146a73a8a801c38a31a7bd88b452d32d19cda58e0ca042"
+  version "0.4.0"
+  sha256 "c026c95762646f2497034cb6f5384f57520e191b780e560023e30f318768eaca"
 
   url "https://github.com/overseers-desk/robco-term/releases/download/v#{version}/robco-term-#{version}-macos-arm64.dmg"
   name "RobCo Terminal"
