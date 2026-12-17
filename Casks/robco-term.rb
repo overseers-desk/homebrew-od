@@ -5,8 +5,8 @@
 #   brew install --cask robco-term
 
 cask "robco-term" do
-  version "0.4.1"
-  sha256 "b2f9cc49858cd9a884025bb005383f9af2211466fa15d44a3fb8383ff783fb2a"
+  version "0.4.2"
+  sha256 "4193b9edaf6e40e9b091c6d9e7641093bbb0b7b16e53f5439e9ba1eefe50878a"
 
   url "https://github.com/overseers-desk/robco-term/releases/download/v#{version}/robco-term-#{version}-macos-arm64.dmg"
   name "RobCo Terminal"
@@ -34,9 +34,9 @@ cask "robco-term" do
   ]
 
   caveats <<~CAVEATS
-    The app is unsigned, so macOS refuses its first launch. Open it once from
-    the Finder's context menu, or clear the quarantine attribute:
-      xattr -d com.apple.quarantine "/Applications/RobCo Terminal.app"
+    The app is unsigned, so macOS calls it damaged and refuses its first
+    launch. Clear the quarantine attribute once and it opens:
+      xattr -dr com.apple.quarantine "/Applications/RobCo Terminal.app"
   CAVEATS
 end
 
